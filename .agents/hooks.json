@@ -1,0 +1,17 @@
+{
+  "airnotes-tdd-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./tdd-guard.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
